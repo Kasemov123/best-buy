@@ -13,24 +13,28 @@ Bust-Buy هو نظام متجر إلكتروني متكامل يوفر واجه�
 ## لقطات الشاشة
 
 ### لوحة التحكم (Dashboard)
-![Dashboard](dashboard.png)
-لوحة التحكم توفر نظرة عامة على أداء المتجر مع إحصائيات المبيعات والطلبات الحديثة.
+![Admin dashboard](myimages/dashboard.png)
+لوحة التحكم توفر نظرة عامة على أداء المتجر مع إحصائيات المبيعات والطلبات الحديثة وادارة كاملة للمشروع.
 
+### إضافة طلب جديد
+![User dashboard](myimages/userDashboard.png)
+لوحة تحكم المستخجم تعرض الاسعارات ان وجدت وتتيح تتبع الطلب.
 ### صفحة الشراء
-![Checkout Page](checkout.png)
+![Checkout Page](myimages/shop.png)
 صفحة شراء مبسطة وسهلة الاستخدام لإنهاء عملية الشراء بسرعة.
 
 ### عرض المنتج
-![Product View](product-view.png)
+![Product View](myimages/viewProduct.png)
 صفحة منتج تفصيلية تحتوي على صور عالية الجودة ومواصفات كاملة وتقييمات العملاء.
 
-### إضافة طلب جديد
-![Add Order](add-order.png)
-واجهة إضافة طلب جديد يدوياً من قبل المسؤول.
-
 ### عرض الطلبات
-![Order View](order-view.png)
-صفحة عرض تفاصيل الطلب الكاملة وتتبع حالة الشحن.
+![Order View](myimages/adminViewOrder.png)
+ صفحة عرض تفاصيل الطلب الكاملة وتتبع حالة اطلب وحالة الشحن.
+
+ ### اضافة كوبون
+![Add coupon](myimages/adminAddCoupon.png)
+واجهة إضافة خصم جديد يدوياً من قبل المسؤول.
+
 
 ## التقنيات المستخدمة
 
@@ -40,7 +44,10 @@ Bust-Buy هو نظام متجر إلكتروني متكامل يوفر واجه�
 - **Authentication:** BREEZE
 
 ## التثبيت
-
+1. قم بتنزل المشروع ثم فك الضغط
+2. انشئ قاعدة بيانات فارغة وادخل قاعدة البيانات المرفقة مع ملفات المشروع
+3. معلومات تسجيل الدخول موجود بملف login data
+4. شغل المشروع عبر php artisan ser
 
 git clone https://github.com/your-username/bust-buy.git
 "# best-buy" 

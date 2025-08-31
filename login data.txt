@@ -1,0 +1,7 @@
+Admin
+E-mail :admin@example.com
+Password :password
+
+User
+E-mail :user@example.com
+Password :password
